@@ -1,0 +1,8 @@
+{
+  "name": "CampusFlow",
+  "description": "Connecting every route, every rider.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* High-contrast styling for the Light Theme to ensure 100% visible text, bold labels, and rich colors */
+#app-root-shell:not(.bg-neutral-950) {
+  color: #171717 !important;
+}
+
+#app-root-shell:not(.bg-neutral-950) h1,
+#app-root-shell:not(.bg-neutral-950) h2,
+#app-root-shell:not(.bg-neutral-950) h3,
+#app-root-shell:not(.bg-neutral-950) h4 {
+  color: #0a0a0a !important;
+  font-weight: 800 !important;
+}
+
+#app-root-shell:not(.bg-neutral-950) p {
+  color: #262626 !important;
+  font-weight: 500 !important;
+}
+
+#app-root-shell:not(.bg-neutral-950) span,
+#app-root-shell:not(.bg-neutral-950) div {
+  /* Prevent generic light text on light mode background */
+}
+
+#app-root-shell:not(.bg-neutral-950) .text-neutral-400,
+#app-root-shell:not(.bg-neutral-950) .text-neutral-500,
+#app-root-shell:not(.bg-neutral-950) .text-neutral-600 {
+  color: #3b3b3b !important;
+  font-weight: 600 !important;
+}
+
+#app-root-shell:not(.bg-neutral-950) .text-neutral-100,
+#app-root-shell:not(.bg-neutral-950) .text-neutral-200,
+#app-root-shell:not(.bg-neutral-950) .text-neutral-300 {
+  color: #0f0f0f !important;
+  font-weight: 700 !important;
+}
+
+#app-root-shell:not(.bg-neutral-950) label {
+  color: #0d0d0d !important;
+  font-weight: 700 !important;
+}
+
+#app-root-shell:not(.bg-neutral-950) input,
+#app-root-shell:not(.bg-neutral-950) select,
+#app-root-shell:not(.bg-neutral-950) textarea {
+  color: #000000 !important;
+  font-weight: 600 !important;
+  background-color: #fafafa !important;
+  border-color: #cccccc !important;
+}
+
+#app-root-shell:not(.bg-neutral-950) .bg-neutral-900,
+#app-root-shell:not(.bg-neutral-950) .bg-neutral-950,
+#app-root-shell:not(.bg-neutral-950) .bg-neutral-850,
+#app-root-shell:not(.bg-neutral-950) .bg-neutral-800 {
+  background-color: #fafafa !important;
+  color: #171717 !important;
+  border-color: #e5e5e5 !important;
+}
+
+#app-root-shell:not(.bg-neutral-950) .bg-neutral-950\/40,
+#app-root-shell:not(.bg-neutral-950) .bg-neutral-900\/60 {
+  background-color: #f3f4f6 !important;
+}
+
+#app-root-shell:not(.bg-neutral-950) .border-neutral-800,
+#app-root-shell:not(.bg-neutral-950) .border-neutral-700,
+#app-root-shell:not(.bg-neutral-950) .border-neutral-850 {
+  border-color: #d4d4d4 !important;
+}
+
+#app-root-shell:not(.bg-neutral-950) .bg-teal-500\/10 {
+  background-color: rgba(20, 184, 166, 0.15) !important;
+  border-color: rgba(20, 184, 166, 0.4) !important;
+}
+
+#app-root-shell:not(.bg-neutral-950) .text-teal-300,
+#app-root-shell:not(.bg-neutral-950) .text-teal-400 {
+  color: #0d9488 !important; /* darker teal for contrast */
+}
+
+#app-root-shell:not(.bg-neutral-950) .text-neutral-100 {
+  color: #111827 !important;
+}
+
+/* Let headers have high contrast font-weight and clear visual tracking */
+h1, h2, h3 {
+  letter-spacing: -0.025em;
+}
